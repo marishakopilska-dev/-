@@ -1,0 +1,6 @@
+{
+  "name": "LAST LIFT — 2D Pixel Art Horror",
+  "description": "Выживание внутри старого грузового лифта в захваченном монстрами здании. Спуститесь с 20-го этажа на 0-й и спасите выживших.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
